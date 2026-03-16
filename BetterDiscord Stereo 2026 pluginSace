@@ -2,10 +2,10 @@
 /**
  * @name StereoSound
  * @version 0.0.2
- * @author sh6un
+ * @author aceuslanmaz
  * @authorId 1051196951141548052
- * @source https://raw.githubusercontent.com/sh6un/Stereo/refs/heads/main/StereoSound.plugin.js
- * @updateUrl https://raw.githubusercontent.com/sh6un/Stereo/refs/heads/main/StereoSound.plugin.js
+ * @source https://github.com/ACEUSLANMAZ
+ * @updateUrl https://github.com/ACEUSLANMAZ
  * @description Enables Stereo to your own microphone's output.
  */
 module.exports = class StereoSound {
@@ -13,7 +13,7 @@ module.exports = class StereoSound {
         this.config = {
             info: {
                 name: "StereoSound",
-                authors: [{ name: "sh6un" }],
+                authors: [{ name: "aceuslanmaz" }],
                 version: "0.0.2",
             },
             defaultConfig: []
@@ -87,4 +87,4 @@ This does fix crashing occurred by cameras starting and screenshares, however mo
 Feedback is more than welcome, please star the repository too!
 
 Once again, thanks to ascend for fixing this issue and helping with the majority of this!
-https://discord.gg/rCcHdjzY
+https://discord.gg/62aNbWBJda
